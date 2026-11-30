@@ -1,6 +1,6 @@
 {
   "version": "0.3",
-  "updated_at": "2026-10-21",
+  "updated_at": "2026-11-30",
   "status": "korean_wikipedia_index_expanded",
   "notice": "위키백과의 List of magicians를 참고한 한글·영문 A–Z 색인입니다. 상세 프로필과 이름만 확인한 예비 인물을 구분합니다. 한글 표기는 일부 임시 음역이며 향후 검토가 필요합니다. 자기소개 기반 프로필은 외부 문헌으로 검증된 인물과 구분합니다. 비밀 기법·저작권 자료는 옮기지 않습니다.",
   "tags": {
@@ -2095,6 +2095,66 @@
         "credit": "1899년 애들레이드 헤르만 초상. 사진 데이비드 배크랙. 뉴욕공립도서관 Billy Rose Theatre Division 소장, 이미지 ID 59010028.",
         "imageSource": "https://old-digitalcollections.nypl.org/items/d2190370-6018-013e-4482-0242ac110002",
         "note": "자료 확인일 2026년 11월 9일. 출생 성씨 철자는 출처마다 다릅니다. 《노아의 방주》 초연일과 런던·파리 공연의 정확한 날짜는 확인되지 않았습니다."
+      }
+    },
+    {
+      "id": "richard-potter",
+      "display_name": "Richard Potter",
+      "name_ko": "리처드 포터",
+      "initial": "P",
+      "years": "1783–1835",
+      "specialties": [
+        "stage",
+        "humor",
+        "storytelling"
+      ],
+      "profile_status": "editorial",
+      "summary": "19세기 초 미국에서 마술과 복화술, 유머를 결합해 순회공연한 흑인 공연자.",
+      "evidence": [
+        {
+          "title": "[1] Black Heritage Trail of New Hampshire, Richard Potter 기념표지",
+          "url": "https://blackheritagetrailnh.org/nh-black-history-marker-sites/andover-nh-richard-potter"
+        },
+        {
+          "title": "[2] NHPR, 2018.6.22, N.H. Firsts: The Magical World of Richard Potter",
+          "url": "https://www.nhpr.org/nh-news/2018-06-22/n-h-firsts-the-magical-world-of-richard-potter"
+        },
+        {
+          "title": "[3] New England Historical Society, Richard Potter, Celebrity Black Magician of the 19th Century",
+          "url": "https://newenglandhistoricalsociety.com/richard-potter-celebrity-black-magician-of-the-19th-century/"
+        },
+        {
+          "title": "[4] Newport Historical Society, 2023.11.1 전기 작가 강연 안내",
+          "url": "https://newporthistory.org/event/richard-potter-americas-first-black-celebrity-a-talk-with-scholar-john-hodgeson/"
+        },
+        {
+          "title": "[5] Andover Historical Society의 NH Gives 기관 소개",
+          "url": "https://www.nhgives.org/organization/andover-historical-society-nhg"
+        },
+        {
+          "title": "[6] NHPR, 2026.6.19, Andover’s Richard Potter celebrated…",
+          "url": "https://www.nhpr.org/nh-news/2026-06-19/first-black-celebrity-juneteenth-richard-potter-nh"
+        }
+      ],
+      "coaching_lens": [],
+      "editorial": {
+        "title": "리처드 포터 — 마술과 복화술로 미국을 순회한 흑인 공연자",
+        "intro": [
+          "리처드 포터(Richard Potter, 1783–1835)는 19세기 초 미국에서 활동한 흑인 마술사이자 복화술사다. 목소리가 다른 곳에서 들리는 듯한 효과와 마술, 유머를 한 공연에 묶어 관객을 만났다. 당시 공연자를 기리는 Black Heritage Trail of New Hampshire는 그가 미국과 캐나다를 오가며 오랫동안 순회했다고 기록한다. [1][2]",
+          "그의 공연에는 카드와 동전, 달걀처럼 익숙한 물건이 등장했다. New England Historical Society가 소개하는 프로그램에는 동전이 유리잔을 통과하는 효과, 모자에 넣은 달걀이 팬케이크로 바뀌는 장면, 모자 사이를 이동하는 달걀 등이 있다. 복화술에서는 주전자 등 예상 밖의 장소에서 목소리가 들리는 장면을 만들었다. 오늘날의 단일 장르 공연에 앞서 마술과 말, 익살을 조합한 무대였음을 보여 준다. 이 해석은 편집부의 공연 구성 관점이다. [3]",
+          "포터가 활동했던 장소 가운데 뉴포트의 브릭 마켓(Brick Market)이 역사기관의 기록에 남아 있다. 정확한 공연일과 전체 프로그램은 추가 확인이 필요하지만, Newport Historical Society는 지역 주민들이 그의 공연을 즐겼다고 설명한다. 그의 경력은 무대의 인기와 인종차별의 위험이 함께 존재했던 시기를 보여 준다. [4]",
+          "1815년 포터와 아내 샐리는 뉴햄프셔주 앤도버로 이주했다. 그가 살던 일대는 오늘날 Potter Place라는 이름으로 기억된다. 공연 자료와 지역의 기억을 함께 살펴보면, 한 마술사의 업적은 공연 기법뿐 아니라 관객과 지역사회에 남긴 흔적에서도 찾을 수 있다. 포터의 생애는 마술사와 복화술사가 초기 미국 대중공연을 형성해 간 과정을 보여 주는 사례다. [1][5]"
+        ],
+        "timeline": [
+          "1783 · 출생 · [2][6] 일치. 세부 출생지 표기는 아래 검증 메모 참조",
+          "1811 무렵 · 존 래니의 은퇴 후 독자 공연 활동 · [6]. 당시 광고 원본 대조 필요",
+          "19세기 초 · 마술·복화술·유머를 결합한 순회공연. 뉴포트 브릭 마켓 공연 기록 · [1][4]. 특정 공연일 미확인",
+          "1815 · 아내 샐리와 앤도버 이주 · [1]. 토지 취득과 실제 이주 시점을 구분",
+          "약 1830 · 공연 입장권 자료 · [6]의 이미지 캡션과 소장처 표기. 원본 컬렉션 번호 미확인",
+          "1835 · 사망 · [2][6]. 본문에서는 연도만 표기",
+          "2022 · Potter Place의 새 기념표지 조성 · [5]. 생전 활동과 사후 기념사업을 구분"
+        ],
+        "note": "자료 확인일 2026년 11월 30일. 출생지와 일부 공연 일정은 출처 간 차이가 있어 추가 검증이 필요합니다. 사진·입장권은 복제 허락이 미확인되어 아래 참고자료 원본 링크로 제공합니다."
       }
     }
   ],
