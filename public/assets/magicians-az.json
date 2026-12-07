@@ -1,6 +1,6 @@
 {
   "version": "0.3",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-07",
   "status": "korean_wikipedia_index_expanded",
   "notice": "위키백과의 List of magicians를 참고한 한글·영문 A–Z 색인입니다. 상세 프로필과 이름만 확인한 예비 인물을 구분합니다. 한글 표기는 일부 임시 음역이며 향후 검토가 필요합니다. 자기소개 기반 프로필은 외부 문헌으로 검증된 인물과 구분합니다. 비밀 기법·저작권 자료는 옮기지 않습니다.",
   "tags": {
@@ -2155,6 +2155,70 @@
           "2022 · Potter Place의 새 기념표지 조성 · [5]. 생전 활동과 사후 기념사업을 구분"
         ],
         "note": "자료 확인일 2026년 11월 30일. 출생지와 일부 공연 일정은 출처 간 차이가 있어 추가 검증이 필요합니다. 사진·입장권은 복제 허락이 미확인되어 아래 참고자료 원본 링크로 제공합니다."
+      }
+    },
+    {
+      "id": "ching-ling-foo",
+      "display_name": "Ching Ling Foo",
+      "name_ko": "칭 링 푸",
+      "initial": "C",
+      "years": "19세기 말~20세기 초 활동 · 1854년 출생",
+      "specialties": [
+        "stage",
+        "illusion",
+        "storytelling"
+      ],
+      "profile_status": "editorial",
+      "summary": "1898년 미국 공연으로 주목받은 중국 마술사. 수조와 아이 등장 레퍼토리 및 국제 활동 기록이 남아 있습니다.",
+      "coaching_lens": [],
+      "evidence": [
+        {
+          "title": "[1] 미국 의회도서관, 후디니와 칭 링 푸 사진, 96518813",
+          "url": "https://www.loc.gov/item/96518813/"
+        },
+        {
+          "title": "[2] AFI Catalog, Ching Ling Foo Outdone",
+          "url": "https://catalog.afi.com/Film/30711-CHING-LING-FOO-OUTDONE"
+        },
+        {
+          "title": "[3] NYPL, 가족·조수·리언 무저 홍보사진",
+          "url": "https://old-digitalcollections.nypl.org/items/ca7c9760-1266-013e-dd66-0242ac110002"
+        },
+        {
+          "title": "[4] NYPL, 켈러·칭 링 푸·치 토이 등의 단체사진",
+          "url": "https://old-digitalcollections.nypl.org/items/174d9150-279d-013e-7908-0242ac110002"
+        },
+        {
+          "title": "[5] Potter & Potter Auctions, 후디니와 칭 링 푸 사진",
+          "url": "https://auction.potterauctions.com/online-auctions/potter-potter/houdini-harry-full-length-photograph-of-houdini-and-ching-ling-foo-brighton-beach-1913-report-473197"
+        },
+        {
+          "title": "CHSA Museum, 연구자 Samuel Porteous 강연",
+          "url": "https://www.youtube.com/watch?v=fkK2oiElnnI"
+        },
+        {
+          "title": "SAM Hall of Fame 인명 목록",
+          "url": "https://www.samhalloffame.com/members/"
+        }
+      ],
+      "editorial": {
+        "title": "칭 링 푸 — 중국 무대 마술의 국제적 흔적",
+        "intro": [
+          "칭 링 푸(Ching Ling Foo)는 19세기 말과 20세기 초에 국제적으로 활동한 중국 마술사다. 미국 의회도서관은 그가 미국·남아프리카·유럽에서 성공적으로 공연했다고 설명한다. 미국영화연구소(AFI)는 그가 1898년 미국에 마술 공연을 선보이며 큰 관심을 끌었다고 기록한다. [1][2]",
+          "대표 레퍼토리로는 수조와 어린아이를 등장시키는 마술이 알려져 있다. AFI의 역사 설명은 칭 링 푸가 비어 있는 수조에서 아이를 나타나게 하는 연기를 했다고 적는다. 이 장면을 연상시키는 제목의 영화 《Ching Ling Foo Outdone》도 1900년에 제작되었다. 다만 이 영화의 내용을 칭 링 푸 본인의 실제 무대 촬영으로 소개해서는 안 된다. AFI는 영화의 제작사와 촬영 효과를 별도로 설명하며 제작 이력에도 미확정 사항을 남기고 있다. [2]",
+          "그의 활동은 사진 자료에서도 확인된다. 뉴욕공립도서관은 가족·조수·매니저 리언 무저와 함께한 홍보사진을 1898~1902년 자료로 분류한다. 1914년 사진에는 칭 링 푸와 딸 치 토이(Chee Toy), 해리 켈러를 비롯한 마술사들이 함께 등장한다. 이 사진들은 한 명의 마술사와 그를 둘러싼 가족·흥행 관계자·동료의 연결을 살펴볼 단서다. [3][4]",
+          "칭 링 푸를 소개하는 기록에서는 비슷한 이름의 청 링 수(Chung Ling Soo)와 구분해야 한다. 청 링 수는 중국인 무대 인물을 연기한 윌리엄 엘스워스 로빈슨의 예명이다. 두 인물을 분리해 읽는 일은 중국 출신 공연자의 국제 활동과 당시 서구 무대의 중국 이미지 차용을 이해하는 데 필요하다. 이 문화사적 관점은 편집부의 해석이다. [5]"
+        ],
+        "timeline": [
+          "1854 · 출생 · [1][2] 일치. 세부 출생지·본명 표기는 추가 검증",
+          "1898 · 미국에서 마술 공연을 선보임 · [2]. 첫 공연의 극장·정확한 날짜 미확인",
+          "1898~1902 · 가족·조수·매니저와 함께한 홍보사진 · [3]. 기관의 제작 구간이며 단일 촬영일이 아님",
+          "1900 · 《Ching Ling Foo Outdone》 등장 · [2]. 본인 무대의 실황으로 확인된 자료가 아님",
+          "약 1912 · 후디니와 브라이턴비치에서 함께한 사진 · [1] 기관 추정 연도. 유사 사진의 1913년 표기와 추가 대조 필요",
+          "1914 · 켈러·치 토이 등과 함께한 단체사진 · [4]",
+          "사망연도 검토 중 · 기관 목록은 약 1922년, 일부 마술단체 목록은 1927년 표기 · 아래 검증 메모 참조"
+        ],
+        "note": "자료 확인일 2026년 12월 7일. 사망연도는 약 1922년과 1927년 기록이 달라 확정하지 않았습니다. 한글명은 임시 음역이며 본명·세부 공연 일정은 추가 검증이 필요합니다. 사진은 이용 허락이 미확인되어 원본 열람 링크로 제공합니다."
       }
     }
   ],
