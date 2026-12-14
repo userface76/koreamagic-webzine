@@ -30,9 +30,9 @@
    if(!a)return '';
    const photo=safeUrl(a.image), original=safeUrl(a.imageSource);
    return '<details id="'+E(p.id)+'"><summary>'+E(a.title)+'</summary>'+
-     (photo&&original?'<figure style="margin:1rem 0"><img src="'+E(photo)+'" alt="1899년 애들레이드 헤르만 초상" width="260" loading="lazy" style="max-width:100%;height:auto"><figcaption>'+E(a.credit)+' <a href="'+E(original)+'">소장처 원본</a></figcaption></figure>':'')+
+     (photo&&original?'<figure style="margin:1rem 0"><img src="'+E(photo)+'" alt="'+E(a.imageAlt||a.title)+'" width="260" loading="lazy" style="max-width:100%;height:auto"><figcaption>'+E(a.credit)+' <a href="'+E(original)+'">소장처 원본</a></figcaption></figure>':'')+
      a.intro.map(x=>'<p>'+E(x)+'</p>').join('')+
-     '<h4>주요 활동 연표</h4><ul>'+a.timeline.map(x=>'<li>'+E(x)+'</li>').join('')+'</ul><p>'+E(a.note)+'</p></details>';
+     '<h4>주요 활동 연표</h4><ul>'+a.timeline.map(x=>'<li>'+E(x)+'</li>').join('')+'</ul><p>'+E(a.note)+'</p>'+(Array.isArray(a.verification)?'<h4>검증 메모 · 확인 사실과 보류 사항</h4><ul>'+a.verification.map(x=>'<li>'+E(x)+'</li>').join('')+'</ul>':'')+'</details>';
  }
  function structuredProfile(p){
    if(!p.source_year || !Array.isArray(p.education))return '';

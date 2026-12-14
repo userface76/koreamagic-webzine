@@ -1,6 +1,6 @@
 {
   "version": "0.3",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-14",
   "status": "korean_wikipedia_index_expanded",
   "notice": "위키백과의 List of magicians를 참고한 한글·영문 A–Z 색인입니다. 상세 프로필과 이름만 확인한 예비 인물을 구분합니다. 한글 표기는 일부 임시 음역이며 향후 검토가 필요합니다. 자기소개 기반 프로필은 외부 문헌으로 검증된 인물과 구분합니다. 비밀 기법·저작권 자료는 옮기지 않습니다.",
   "tags": {
@@ -2219,6 +2219,103 @@
           "사망연도 검토 중 · 기관 목록은 약 1922년, 일부 마술단체 목록은 1927년 표기 · 아래 검증 메모 참조"
         ],
         "note": "자료 확인일 2026년 12월 7일. 사망연도는 약 1922년과 1927년 기록이 달라 확정하지 않았습니다. 한글명은 임시 음역이며 본명·세부 공연 일정은 추가 검증이 필요합니다. 사진은 이용 허락이 미확인되어 원본 열람 링크로 제공합니다."
+      }
+    },
+    {
+      "id": "long-tack-sam",
+      "display_name": "Long Tack Sam",
+      "name_ko": "롱 택 샘",
+      "initial": "L",
+      "years": "1911~1930년대 주요 활동 · 1961년 사망 · 출생연도 검토 중",
+      "specialties": [
+        "stage",
+        "physical",
+        "storytelling"
+      ],
+      "profile_status": "editorial",
+      "summary": "마술과 곡예를 결합한 공연단을 이끌며 국제적으로 활동한 중국 출신 공연가. 1936년 뉴질랜드 공연 기록이 남아 있습니다.",
+      "coaching_lens": [],
+      "aliases": [
+        "Long Tak Sam",
+        "Long Tuck Sam",
+        "Lung Te Shan",
+        "롱택샘",
+        "룽더산"
+      ],
+      "evidence": [
+        {
+          "title": "[1] NFB · 직업·국제 활동·플레밍과의 관계",
+          "url": "https://www.nfb.ca/film/the_magical_life_of_long_tack_sam/"
+        },
+        {
+          "title": "[2] National Portrait Gallery · 1911~1930년대 활동 해설",
+          "url": "https://npg.si.edu/blog/long-tack-sams-magical-fame-and-mysterious-vanishing-act"
+        },
+        {
+          "title": "[3] Smithsonian · 1919 포스터·CC0·생몰년 기록",
+          "url": "https://www.si.edu/object/long-tack-sam%3Anpg_NPG.2016.115"
+        },
+        {
+          "title": "[4] Radio Record · 1936-05-15 오클랜드 공연 기사",
+          "url": "https://paperspast.natlib.govt.nz/periodicals/RADREC19360515.2.4"
+        },
+        {
+          "title": "[5] 뉴질랜드 국립도서관 · 1936 공연 프로그램 목록",
+          "url": "https://natlib.govt.nz/records/22875496"
+        },
+        {
+          "title": "[6] REEL CANADA · 2003 다큐멘터리·감독",
+          "url": "https://reelcanada.ca/film/the-magical-life-of-long-tack-sam/"
+        },
+        {
+          "title": "[7] 뉴질랜드 국립도서관 · Long Tak Sam 인명 전거",
+          "url": "https://natlib.govt.nz/records/22516967"
+        },
+        {
+          "title": "이미지 복원본·CC0 · Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Long_Tack_Sam_poster_by_Adolph_Friedlander.jpg"
+        },
+        {
+          "title": "이미지 이용 조건 · NPG Open Access",
+          "url": "https://npg.si.edu/open-access-frequently-asked-questions"
+        },
+        {
+          "title": "사용 보류 이미지 · 1936 웰링턴 포스터 원본 기록",
+          "url": "https://natlib.govt.nz/records/23220931"
+        }
+      ],
+      "editorial": {
+        "title": "롱 택 샘: 마술과 곡예를 싣고 세계를 건넌 공연가",
+        "intro": [
+          "롱 택 샘(Long Tack Sam)은 중국 출신의 마술사이자 곡예사다. 하나의 묘기보다 여러 공연 요소가 어우러지는 무대를 이끌었다는 점에서 살펴볼 만한 인물이다. 캐나다 국립영화위원회(NFB)는 그를 국제적으로 활동한 중국인 마술사·곡예사로 소개한다.[1] 스미스소니언 국립초상화미술관 역시 그의 마술·보드빌 활동을 기록한다.[2][3] 여기서 보드빌은 서로 다른 짧은 공연을 한 무대에 묶는 대중 공연 형식을 가리킨다.",
+          "그의 전성기 활동은 국경을 넘었다. 국립초상화미술관의 해설에 따르면 1911년부터 1930년대까지 미국 보드빌 무대에서 활동하면서 여러 대륙을 순회했다.[2] 이번 원고는 이를 경력 전체의 시작과 끝으로 단정하지 않는다. 특히 뉴질랜드의 1936년 공연은 당시 기사와 프로그램 목록으로 구체적으로 확인할 수 있다.[4][5]",
+          "1936년 5월 15일자 《Radio Record》는 오클랜드 His Majesty’s Theatre에서 열린 그의 공연을 다뤘다. 기사에는 유럽 출연진의 버라이어티 공연에 이어 롱 택 샘과 중국인 단원들이 마술과 곡예를 선보였다고 기록되어 있다.[4] 뉴질랜드 국립도서관에는 같은 해 5월 30일 웰링턴, 6월 13일 크라이스트처치 공연 프로그램도 목록화되어 있다.[5] 이는 개인의 명성과 함께 공연단 전체의 움직임을 읽을 수 있는 자료다. 다만 프로그램 날짜는 예정 공연의 기록이며, 각 회차의 실제 개최를 모두 입증하는 것은 아니다.",
+          "오늘날 그의 삶에 접근할 통로는 공연 기록만이 아니다. 증손녀 앤 마리 플레밍(Ann Marie Fleming)은 다큐멘터리 《The Magical Life of Long Tack Sam》(2003)을 통해 가족의 기억과 국제적인 활동의 흔적을 추적했다.[1][6] 마술사로서의 경력은 NFB와 스미스소니언, 공연의 구체적 모습은 당시 뉴질랜드 기사와 프로그램을 함께 읽을 때 더 입체적으로 보인다.",
+          "롱 택 샘을 소개하는 일은 유명한 마술의 이름을 나열하는 작업을 넘어선다. 여러 장르와 출연자가 함께 만든 무대가 어떻게 한 공연가의 이름으로 기억되는지 돌아보게 한다. 이 마지막 관점은 자료에 근거한 편집적 해석이며, 별도의 역사적 업적으로 단정한 것은 아니다."
+        ],
+        "timeline": [
+          "1884년 또는 1885년 · 출생연도 이견. 본문에서 단일 연도 확정 보류 · [2]는 1884, [3]은 1885. [7]도 제목과 설명이 다름",
+          "1911~1930년대 · 미국 보드빌 및 국제 순회 활동 · [2] 기관 해설. 전 경력의 시작·종료일은 아님",
+          "1919년 · 홍보 포스터 제작 · [3] 소장품 제작연도. 특정 공연 개최일을 뜻하지 않음",
+          "1936-05-15 · 오클랜드 공연을 다룬 기사 발행 · [4] 당시 기사. 기사 발행일과 공연일 구분",
+          "1936-05-30 / 06-13 · 웰링턴 / 크라이스트처치 공연 프로그램 기록 · [5] 도서관 목록. 원본 전면 및 각 공연 개최 여부 추가 확인",
+          "1961년 · 사망 · [2][3][7] 일치. 정확한 월일은 본문 미사용",
+          "2003년 · 플레밍의 다큐멘터리 제작 · [6] 연도, [1] 감독과 가족 관계 확인. 사후 기록"
+        ],
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Long_Tack_Sam_poster_by_Adolph_Friedlander.jpg/960px-Long_Tack_Sam_poster_by_Adolph_Friedlander.jpg",
+        "imageAlt": "롱 택 샘의 1919년 공연 홍보 포스터",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Long_Tack_Sam_poster_by_Adolph_Friedlander.jpg",
+        "credit": "1919년 공연 홍보 포스터(인물 사진 아님). Adolph Friedlander 공방 제작. National Portrait Gallery, Smithsonian Institution, NPG.2016.115. 복원 Adam Cuerden. Wikimedia Commons 제공, CC0 1.0. 소장기관 취득 지원: Asian Pacific American Initiatives Pool / Smithsonian Asian Pacific American Center.",
+        "note": "자료 확인일 2026-12-14. 출생연도는 NPG 해설 1884년, 소장품 기록 1885년으로 상충합니다. 한글명은 임시 음역입니다. 출생명·중국어 한자·데뷔와 은퇴·수상·창안 여부·각 공연 실제 개최는 추가 검증이 필요합니다. 1936 웰링턴 포스터는 사용 권리가 미확인되어 원본 링크만 제공합니다.",
+        "verification": [
+          "확인된 범위: 활동명 Long Tack Sam과 전거 변형 Long Tak Sam, 마술사·곡예사 직업, 1919 포스터, 1936 공연 기사·프로그램 기록, 1961 사망연도, 2003 다큐멘터리.",
+          "교차 확인: 직업은 NFB [1]와 Smithsonian [2][3]에서 대조했습니다. [3]의 Smithsonian·NPG 표기는 동일 소장품 기록으로 독립 출처 두 개가 아닙니다.",
+          "접근 한계: [1][6]은 직접 페이지 열람, [2][3][4][5][7]은 검색 수집 기관 본문·메타데이터 확인에 근거합니다. 일부 원문은 직접 열람 오류 또는 iframe으로 제한되어 원본 지면·프로그램 전면은 미확인입니다. [4]는 OCR 오류 가능성이 있습니다.",
+          "공연 검증: [4]의 오클랜드 기사와 [5]의 다른 도시 프로그램은 같은 회차의 교차 검증이 아닙니다. 프로그램 날짜는 예정 기록이며 실제 개최 여부를 모두 입증하지 않습니다.",
+          "영화 검증: [1]과 [6]은 감독·작품 정보를 대조했으나 배급 정보를 공유했을 가능성이 있어 완전히 독립된 전기로 보지 않습니다.",
+          "중복 확인 범위: 게시 전 GitHub·운영 공개 색인 각 106명 및 기존 관리대장 5인에서 동일 인물을 찾지 못했습니다. 비공개·미색인 자료 전체의 전수 검증은 미완료입니다.",
+          "이미지: 개별 소장품 [3]과 Commons 복원본에서 CC0를 확인했습니다. 출처표시는 CC0 의무 조건이 아니지만 제작·소장·복원자·원문 링크를 유지합니다."
+        ]
       }
     }
   ],
